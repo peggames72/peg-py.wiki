@@ -1,5 +1,5 @@
 # import
-first you type `import`
+first you type
 
 `import hy`
 
